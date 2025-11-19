@@ -1,0 +1,66 @@
+/* 🟦 DO NOT OVERRIDE GLOBAL BACKGROUND
+   Streamlit themes rely on this.
+*/
+
+/* ------------------------------
+   CARD COMPONENTS
+------------------------------ */
+.card {
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(6px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 16px;
+}
+
+/* ------------------------------
+   STATUS BADGES
+------------------------------ */
+.badge {
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+}
+
+.badge-sold {
+    background-color: #28a745;
+}
+
+.badge-unsold {
+    background-color: #ffc107;
+    color: black;
+}
+
+.badge-live {
+    background-color: #dc3545;
+}
+
+.badge-paused {
+    background-color: #fd7e14;
+}
+
+.badge-ended {
+    background-color: #6c757d;
+}
+
+/* ------------------------------
+   BUTTONS
+------------------------------ */
+.stButton > button {
+    background-color: #4b7bec;
+    color: white !important;
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    border: none;
+}
+
+.stButton > button:hover {
+    background-color: #3867d6;
+}
+
+/* ------------------------------
+   TABLES
+------------------------------ */
